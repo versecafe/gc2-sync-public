@@ -1,0 +1,9 @@
+# GitCafe staging test: runs only when dispatched by hand.
+name: Release smoke
+on: workflow_dispatch
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "$RUNNER_NAME $GITHUB_SERVER_URL $GITHUB_SHA"; sleep 20
